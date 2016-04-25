@@ -5,3 +5,8 @@ After that, you can check out our custom hardware built around Arduino Nano:
 * [Sensorboard](Sensorboard)
 
 When you have an understanding of what each piece of hardware does, you can have a look at the source code.
+
+Recommended reading about the Märklin/Motorola protocol:
+* http://www.heise.de/ct/Redaktion/cm/buch/digit_1.html
+* http://www.digital-bahn.de/info_tech/motorola.htm
+* http://home.arcor.de/dr.koenig/digital/homepag.htm
