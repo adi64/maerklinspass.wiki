@@ -1,3 +1,5 @@
+If you have no idea what this is: Watch this [YouTube demo](https://youtu.be/2NQkoNMP4AM)!
+
 A good starting point is the explanation of our [Train Controller Demo](Train-Controller-Demo) setup.
 
 After that, you can check out our custom hardware built around Arduino Nano:
