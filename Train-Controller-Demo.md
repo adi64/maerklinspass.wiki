@@ -1,5 +1,8 @@
 This program controls the movement of 3 trains on 4 track segments (see track layout below)
 ensuring that at most one train is on a particular segment.
+
+![](images/aufbau.jpg)
+
 The current position of a train is tracked by monitoring the segment borders.
 Each passing train generates an event on the CAN bus. The event ID for each segment border
 is marked on the track layout next to the respective parenthesis in hexadecimal format. (e.g. 308)
