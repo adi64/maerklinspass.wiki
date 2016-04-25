@@ -15,6 +15,6 @@ When the switch returns to its default position, another message is sent, again 
 current local timestamp and the duration during which the switch was activated.
 This way it is possible to distinguish between activation and deactivation messages.
 
-Debouncing is applied to prevent sending multiple unwanted messages.
+Debouncing is applied in software to prevent sending multiple unwanted messages.
 
 The last sensorboard in the CAN chain has to terminate the CAN bus.
